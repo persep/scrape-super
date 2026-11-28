@@ -17064,6 +17064,15 @@
     "category": "Aperitivos > Frutos secos y fruta desecada"
   },
   {
+    "id": "18261",
+    "ean": "8402001060878",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18261/pan-tostado-canape-hacendado-paquete",
+    "name": "Pan tostado canapé Hacendado",
+    "description": "Paquete",
+    "category": "Panadería y pastelería > Pan tostado y rallado"
+  },
+  {
     "id": "18265",
     "ean": "8402001055027",
     "brand": "Deliplus",
@@ -17190,6 +17199,15 @@
     "category": "Agua y refrescos > Isotónico y energético"
   },
   {
+    "id": "18293",
+    "ean": "8402001061653",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18293/delicias-queso-hacendado-papaya-rellenas-mermelada-pina-rellenas-con-crema-mango-bandeja",
+    "name": "Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango",
+    "description": "Bandeja",
+    "category": "Charcutería y quesos > Queso untable, fresco y especialidades"
+  },
+  {
     "id": "18294",
     "ean": "8402001059247",
     "brand": "Hacendado",
@@ -17278,6 +17296,15 @@
     "name": "Mousse de carne y pescado Gourmet Gold gato adulto Purina",
     "description": "Tarrina",
     "category": "Mascotas > Gato"
+  },
+  {
+    "id": "18326",
+    "ean": "8006530116763",
+    "brand": "Gillette",
+    "url": "https://tienda.mercadona.es/product/18326/maquinilla-depilacion-desechable-gillette-venus-2-hojas-simply-smooth-paquete",
+    "name": "Maquinilla depilación desechable Gillette Venus 2 hojas Simply Smooth",
+    "description": "Paquete",
+    "category": "Cuidado facial y corporal > Depilación"
   },
   {
     "id": "18330",
@@ -18216,6 +18243,15 @@
     "category": "Azúcar, caramelos y chocolate > Chocolate"
   },
   {
+    "id": "18792",
+    "ean": "8402001063015",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18792/cheesecake-con-turron-muy-cremoso-hacendado-congelado-tarrina",
+    "name": "Cheesecake con turrón muy cremoso Hacendado congelado",
+    "description": "Tarrina",
+    "category": "Congelados > Tartas y churros"
+  },
+  {
     "id": "18793",
     "ean": "8402001061301",
     "brand": "Bosque Verde",
@@ -18315,6 +18351,15 @@
     "category": "Carne > Cerdo"
   },
   {
+    "id": "18891",
+    "ean": "8402001061363",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18891/parches-hidrogel-ojos-con-peptidos-deliplus-paquete",
+    "name": "Parches hidrogel para ojos con péptidos Deliplus",
+    "description": "Paquete",
+    "category": "Cuidado facial y corporal > Cuidado e higiene facial"
+  },
+  {
     "id": "1892",
     "ean": "8426460035741",
     "brand": null,
@@ -18322,6 +18367,15 @@
     "name": "Hueso blanco de cerdo salado",
     "description": "Bandeja",
     "category": "Carne > Arreglos"
+  },
+  {
+    "id": "18998",
+    "ean": "8402001064623",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18998/queso-viejo-oveja-con-ajo-negro-hacendado-pieza",
+    "name": "Queso viejo de oveja con ajo negro Hacendado",
+    "description": "Pieza",
+    "category": "Charcutería y quesos > Queso curado, semicurado y tierno"
   },
   {
     "id": "1908",
@@ -28285,6 +28339,15 @@
     "name": "Bizcocho relleno de caramelo salado",
     "description": "Paquete",
     "category": "Panadería y pastelería > Bollería de horno"
+  },
+  {
+    "id": "24550",
+    "ean": "8411277350118",
+    "brand": "Jaume Serra",
+    "url": "https://tienda.mercadona.es/product/24550/cava-semi-seco-jaume-serra-botella",
+    "name": "Cava semi seco Jaume Serra",
+    "description": "Botella",
+    "category": "Bodega > Sidra y cava"
   },
   {
     "id": "24551",
@@ -50405,6 +50468,15 @@
     "brand": "Hacendado",
     "url": "https://tienda.mercadona.es/product/52172/pate-cerdo-campana-hacendado-bandeja",
     "name": "Paté de cerdo campaña Hacendado",
+    "description": "Bandeja",
+    "category": "Charcutería y quesos > Paté y sobrasada"
+  },
+  {
+    "id": "52173",
+    "ean": "8480000521736",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/52173/pastel-pescado-hacendado-bandeja",
+    "name": "Pastel de pescado Hacendado",
     "description": "Bandeja",
     "category": "Charcutería y quesos > Paté y sobrasada"
   },
