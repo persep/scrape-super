@@ -3609,6 +3609,15 @@
     "category": "Azúcar, caramelos y chocolate > Chocolate"
   },
   {
+    "id": "12196",
+    "ean": "8402001025884",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/12196/paleta-sombras-ojos-deliplus-12-grises",
+    "name": "Paleta sombras de ojos Deliplus 12 grises",
+    "description": null,
+    "category": "Maquillaje > Ojos"
+  },
+  {
     "id": "12238",
     "ean": "8410109005707",
     "brand": "Senzza",
@@ -16702,6 +16711,24 @@
     "name": "Bocaditos en salsa gato adulto Delikuit",
     "description": "Caja",
     "category": "Mascotas > Gato"
+  },
+  {
+    "id": "18173.1",
+    "ean": "8402001060465",
+    "brand": "",
+    "url": "https://tienda.mercadona.es/product/18173.1/pan-integral-trigo-100",
+    "name": "Pan integral de trigo 100%",
+    "description": null,
+    "category": "Panadería y pastelería > Pan de horno"
+  },
+  {
+    "id": "18173.2",
+    "ean": "8402001060465",
+    "brand": "",
+    "url": "https://tienda.mercadona.es/product/18173.2/pan-integral-trigo-100-rebanado",
+    "name": "Pan integral de trigo 100% rebanado",
+    "description": null,
+    "category": "Panadería y pastelería > Pan de horno"
   },
   {
     "id": "18176",
@@ -63934,6 +63961,15 @@
     "name": "Vino tinto suave y afrutado El Pescaito",
     "description": "Botella",
     "category": "Bodega > Vino tinto"
+  },
+  {
+    "id": "67892",
+    "ean": "8480000678928",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/67892/surtido-picos-colines-reganas-con-sesamo-hacendado-paquete",
+    "name": "Surtido de picos, colines y regañás con sésamo Hacendado",
+    "description": "Paquete",
+    "category": "Panadería y pastelería > Picos, rosquilletas y picatostes"
   },
   {
     "id": "67893",
