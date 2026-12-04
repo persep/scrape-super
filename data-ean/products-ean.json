@@ -16119,6 +16119,24 @@
     "category": "Panadería y pastelería > Bollería envasada"
   },
   {
+    "id": "17952",
+    "ean": "8410590720011",
+    "brand": "Ladrón",
+    "url": "https://tienda.mercadona.es/product/17952/bebida-cider-con-gas-ladron-manzanas",
+    "name": "Bebida cider con gas Ladrón de manzanas",
+    "description": null,
+    "category": "Bodega > Cerveza"
+  },
+  {
+    "id": "17953",
+    "ean": "8410590720028",
+    "brand": "Ladrón",
+    "url": "https://tienda.mercadona.es/product/17953/bebida-cider-con-gas-ladron-manzanas-botellin",
+    "name": "Bebida cider con gas Ladrón de manzanas",
+    "description": "Botellín",
+    "category": "Bodega > Cerveza"
+  },
+  {
     "id": "17961",
     "ean": "8410261152110",
     "brand": "Don Simón",
@@ -17190,6 +17208,78 @@
     "category": "Azúcar, caramelos y chocolate > Chocolate"
   },
   {
+    "id": "18276",
+    "ean": "8402001054945",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18276/brillo-labios-volumizer-gloss-deliplus-01-transparente-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 01 transparente con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18277",
+    "ean": "8402001054952",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18277/brillo-labios-volumizer-gloss-deliplus-02-transparente-perlado-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 02 transparente perlado con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18278",
+    "ean": "8402001054969",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18278/brillo-labios-volumizer-gloss-deliplus-03-nude-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 03 nude con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18279",
+    "ean": "8402001054976",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18279/brillo-labios-volumizer-gloss-deliplus-04-nude-rosado-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 04 nude rosado con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18280",
+    "ean": "8402001054983",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18280/brillo-labios-volumizer-gloss-deliplus-05-nude-perlado-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 05 nude perlado con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18281",
+    "ean": "8402001054990",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18281/brillo-labios-volumizer-gloss-deliplus-06-coral-perlado-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 06 coral perlado con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18282",
+    "ean": "8402001055003",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18282/brillo-labios-volumizer-gloss-deliplus-07-rosa-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 07 rosa con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
+    "id": "18283",
+    "ean": "8402001055010",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18283/brillo-labios-volumizer-gloss-deliplus-08-rosa-perlado-con-acido-hialuronico",
+    "name": "Brillo de labios Volumizer gloss Deliplus 08 rosa perlado con ácido hialurónico",
+    "description": null,
+    "category": "Maquillaje > Labios"
+  },
+  {
     "id": "18284",
     "ean": "8402001060748",
     "brand": "Deliplus",
@@ -18105,6 +18195,15 @@
     "url": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza",
     "name": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
     "description": "Pieza",
+    "category": "Panadería y pastelería > Bollería de horno"
+  },
+  {
+    "id": "18747",
+    "ean": "8402001063572",
+    "brand": "",
+    "url": "https://tienda.mercadona.es/product/18747/pepitos-rellenos-crema-con-cobertura-cacao-bandeja",
+    "name": "Pepitos rellenos de crema con cobertura de cacao",
+    "description": "Bandeja",
     "category": "Panadería y pastelería > Bollería de horno"
   },
   {
