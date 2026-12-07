@@ -17019,6 +17019,24 @@
     "category": "Conservas, caldos y cremas > Atún y otras conservas de pescado"
   },
   {
+    "id": "18231",
+    "ean": "8402001060649",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18231/aceitunas-verdes-rellenas-pimiento-asado-hacendado",
+    "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+    "description": null,
+    "category": "Aperitivos > Aceitunas y encurtidos"
+  },
+  {
+    "id": "18233",
+    "ean": "8402001060656",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18233/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote",
+    "name": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+    "description": "Bote",
+    "category": "Aperitivos > Aceitunas y encurtidos"
+  },
+  {
     "id": "18234",
     "ean": "5449000028938",
     "brand": "Fanta",
@@ -17053,6 +17071,15 @@
     "name": "Bombones de chocolate con leche Cream Avellana Senzza",
     "description": "Paquete",
     "category": "Azúcar, caramelos y chocolate > Chocolate"
+  },
+  {
+    "id": "18243",
+    "ean": "8402001059667",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18243/golosinas-nubes-banadas-cacao-choc-mallows-hacendado-paquete",
+    "name": "Golosinas nubes bañadas al cacao Choc Mallows Hacendado",
+    "description": "Paquete",
+    "category": "Azúcar, caramelos y chocolate > Golosinas"
   },
   {
     "id": "18247",
@@ -18520,6 +18547,15 @@
     "name": "Queso viejo de oveja con ajo negro Hacendado",
     "description": "Pieza",
     "category": "Charcutería y quesos > Queso curado, semicurado y tierno"
+  },
+  {
+    "id": "19015",
+    "ean": "8402001064852",
+    "brand": "",
+    "url": "https://tienda.mercadona.es/product/19015/pomelos-malla",
+    "name": "Pomelos",
+    "description": "Malla",
+    "category": "Fruta y verdura > Fruta"
   },
   {
     "id": "1908",
