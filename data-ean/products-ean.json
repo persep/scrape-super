@@ -17055,6 +17055,15 @@
     "category": "Cacao, café e infusiones > Cacao soluble y chocolate a la taza"
   },
   {
+    "id": "18237",
+    "ean": "8428076021811",
+    "brand": "Calgonit",
+    "url": "https://tienda.mercadona.es/product/18237/lavavajillas-expert-limon-calgonit-capsulas-paquete",
+    "name": "Lavavajillas Expert limón Calgonit en cápsulas",
+    "description": "Paquete",
+    "category": "Limpieza y hogar > Limpieza vajilla"
+  },
+  {
     "id": "18239",
     "ean": "8402001052439",
     "brand": "Deliplus",
@@ -17620,6 +17629,15 @@
     "name": "Tratamiento para uñas aceite Felin Deliplus 161",
     "description": null,
     "category": "Cuidado facial y corporal > Manicura y pedicura"
+  },
+  {
+    "id": "18395",
+    "ean": "8402001058752",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18395/pepinillos-agridulces-hacendado-calibre-mediano-tarro",
+    "name": "Pepinillos agridulces Hacendado",
+    "description": "Tarro",
+    "category": "Aperitivos > Aceitunas y encurtidos"
   },
   {
     "id": "18398",
@@ -21238,6 +21256,15 @@
     "name": "Detergente ropa de Color y Oscura Bosque Verde líquido",
     "description": "Botella",
     "category": "Limpieza y hogar > Detergente y suavizante ropa"
+  },
+  {
+    "id": "21535",
+    "ean": "8402001046995",
+    "brand": "Compy",
+    "url": "https://tienda.mercadona.es/product/21535/comida-perro-adulto-compy-con-pollo-ternera-frutas-verduras-razas-medianas-grandes-saco",
+    "name": "Comida perro con pollo, ternera, frutas y verduras adulto Compy",
+    "description": "Saco",
+    "category": "Mascotas > Perro"
   },
   {
     "id": "21536",
