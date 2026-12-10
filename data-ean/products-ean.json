@@ -17838,6 +17838,24 @@
     "category": "Panadería y pastelería > Bollería de horno"
   },
   {
+    "id": "18492",
+    "ean": "8402001057311",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18492/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-03-rojo",
+    "name": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 03 rojo",
+    "description": null,
+    "category": "Maquillaje > Ojos"
+  },
+  {
+    "id": "18493",
+    "ean": "8402001057328",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18493/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-04-azul",
+    "name": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul",
+    "description": null,
+    "category": "Maquillaje > Ojos"
+  },
+  {
     "id": "18497",
     "ean": "8445292870009",
     "brand": "Nestlé",
@@ -18546,6 +18564,15 @@
     "url": "https://tienda.mercadona.es/product/18891/parches-hidrogel-ojos-con-peptidos-deliplus-paquete",
     "name": "Parches hidrogel para ojos con péptidos Deliplus",
     "description": "Paquete",
+    "category": "Cuidado facial y corporal > Cuidado e higiene facial"
+  },
+  {
+    "id": "18911",
+    "ean": "8402001055485",
+    "brand": "Facial Clean",
+    "url": "https://tienda.mercadona.es/product/18911/balsamo-facial-limpiador-facial-clean-desmaquilla-limpia-poros-deliplus-bote",
+    "name": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
+    "description": "Bote",
     "category": "Cuidado facial y corporal > Cuidado e higiene facial"
   },
   {
