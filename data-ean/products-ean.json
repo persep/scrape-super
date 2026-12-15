@@ -15849,6 +15849,15 @@
     "category": "Panadería y pastelería > Pan de horno"
   },
   {
+    "id": "17814",
+    "ean": "8402001058141",
+    "brand": "Bosque Verde",
+    "url": "https://tienda.mercadona.es/product/17814/ambientador-spray-santal-bosque-verde-spray",
+    "name": "Ambientador spray Santal Bosque Verde",
+    "description": "Spray",
+    "category": "Limpieza y hogar > Insecticida y ambientador"
+  },
+  {
     "id": "17815",
     "ean": "8006530557498",
     "brand": "Fairy",
@@ -17019,6 +17028,24 @@
     "category": "Conservas, caldos y cremas > Atún y otras conservas de pescado"
   },
   {
+    "id": "18228",
+    "ean": "8402001060618",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18228/aceitunas-verdes-rellenas-jalapeno-hacendado-picantes",
+    "name": "Aceitunas verdes rellenas de jalapeño Hacendado picantes",
+    "description": null,
+    "category": "Aperitivos > Aceitunas y encurtidos"
+  },
+  {
+    "id": "18230",
+    "ean": "8402001060632",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18230/aceitunas-verdes-rellenas-jalapeno-hacendado-picantes-bote",
+    "name": "Aceitunas verdes rellenas de jalapeño Hacendado picantes",
+    "description": "Bote",
+    "category": "Aperitivos > Aceitunas y encurtidos"
+  },
+  {
     "id": "18231",
     "ean": "8402001060649",
     "brand": "Hacendado",
@@ -17973,6 +18000,15 @@
     "category": "Conservas, caldos y cremas > Berberechos y mejillones"
   },
   {
+    "id": "18589",
+    "ean": "8402001059346",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18589/spray-texturizante-volumen-density-deliplus-cabello-fino-con-poca-densidad-con-vitaminas-proteinas-aminoacidos-bote",
+    "name": "Spray texturizante Volumen & Density Deliplus cabello fino y con poca densidad",
+    "description": "Bote",
+    "category": "Cuidado del cabello > Acondicionador y mascarilla"
+  },
+  {
     "id": "18592",
     "ean": "8402001049682",
     "brand": "Deliplus",
@@ -18315,6 +18351,15 @@
     "category": "Panadería y pastelería > Harina y preparado repostería"
   },
   {
+    "id": "18757",
+    "ean": "8402001059278",
+    "brand": "Deliplus",
+    "url": "https://tienda.mercadona.es/product/18757/spray-reactivador-rizos-cabello-curl-refresh-nature-deliplus-apto-metodo-curly-spray",
+    "name": "Spray reactivador de rizos Curl Refresh Nature Deliplus cabello rizado y ondulado",
+    "description": "Spray",
+    "category": "Cuidado del cabello > Fijación cabello"
+  },
+  {
     "id": "18758",
     "ean": "8402001059285",
     "brand": "Color Glow",
@@ -18556,6 +18601,15 @@
     "name": "Lomo de cerdo ibérico adobado",
     "description": "Paquete",
     "category": "Carne > Cerdo"
+  },
+  {
+    "id": "18870",
+    "ean": "8402001063640",
+    "brand": "Condado de Teón",
+    "url": "https://tienda.mercadona.es/product/18870/vino-blanco-sauvignon-blanc-condado-teon-do-rueda-botella",
+    "name": "Vino blanco Sauvignon Blanc Condado de Teón DO Rueda",
+    "description": "Botella",
+    "category": "Bodega > Vino blanco"
   },
   {
     "id": "18891",
@@ -22327,6 +22381,15 @@
     "name": "Cerveza 0,0% sin alcohol Falke",
     "description": "Lata",
     "category": "Bodega > Cerveza sin alcohol"
+  },
+  {
+    "id": "21751",
+    "ean": "8402001051401",
+    "brand": "Semiluna",
+    "url": "https://tienda.mercadona.es/product/21751/vino-rosado-semiluna-do-navarra-botella",
+    "name": "Vino rosado Semiluna DO Navarra",
+    "description": "Botella",
+    "category": "Bodega > Vino rosado"
   },
   {
     "id": "21757",
