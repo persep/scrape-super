@@ -15597,6 +15597,15 @@
     "category": "Aperitivos > Patatas fritas y snacks"
   },
   {
+    "id": "17760",
+    "ean": "8402001055751",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/17760/yogur-griego-dulce-hacendado-con-dulce-leche-galleta-platano",
+    "name": "Yogur griego dulce Hacendado con dulce de leche, galleta y plátano",
+    "description": null,
+    "category": "Postres y yogures > Yogures griegos"
+  },
+  {
     "id": "17768",
     "ean": "8402001044618",
     "brand": "My Soul",
@@ -18630,6 +18639,24 @@
     "category": "Cuidado facial y corporal > Cuidado e higiene facial"
   },
   {
+    "id": "18904",
+    "ean": "8402001064272",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18904/snack-lentejas-horneado-lentils-sabor-queso-feta-oliva-negra-hacendado-paquete",
+    "name": "Snack de lentejas horneado Lentils sabor queso feta y oliva negra Hacendado",
+    "description": "Paquete",
+    "category": "Aperitivos > Patatas fritas y snacks"
+  },
+  {
+    "id": "18906",
+    "ean": "8402001064050",
+    "brand": "Hacendado",
+    "url": "https://tienda.mercadona.es/product/18906/patatas-fritas-onduladas-sabor-setas-trufa-hacendado-paquete",
+    "name": "Patatas fritas onduladas sabor setas y trufa Hacendado",
+    "description": "Paquete",
+    "category": "Aperitivos > Patatas fritas y snacks"
+  },
+  {
     "id": "18911",
     "ean": "8402001055485",
     "brand": "Facial Clean",
@@ -18682,6 +18709,15 @@
     "name": "Aceitunas verdes con hueso aliñadas sabrosas Hacendado",
     "description": "Tarro",
     "category": "Aperitivos > Aceitunas y encurtidos"
+  },
+  {
+    "id": "19039",
+    "ean": "8006530676489",
+    "brand": "Evax",
+    "url": "https://tienda.mercadona.es/product/19039/compresa-normal-evax-cottonlike-con-alas-paquete",
+    "name": "Compresa normal Evax Cottonlike con alas",
+    "description": "Paquete",
+    "category": "Cuidado facial y corporal > Higiene íntima"
   },
   {
     "id": "1908",
