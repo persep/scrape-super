@@ -12663,6 +12663,15 @@
     "category": "Conservas, caldos y cremas > Tomate"
   },
   {
+    "id": "16057",
+    "ean": "8480000160577",
+    "brand": "Listo para Comer",
+    "url": "https://tienda.mercadona.es/product/16057/surtido-mini-tortillas-patata-listo-comer-contiene-unidad-con-lascas-grana-padano-cecina-con-queso-cabra-sobrasada-con-carrillada-boletus-trufa-racion-4-personas",
+    "name": "Surtido mini tortillas de patata Listo para Comer",
+    "description": null,
+    "category": "Pizzas y platos preparados > Listo para Comer"
+  },
+  {
     "id": "16074",
     "ean": "8480000160744",
     "brand": "Hacendado",
@@ -18716,6 +18725,15 @@
     "brand": "Evax",
     "url": "https://tienda.mercadona.es/product/19039/compresa-normal-evax-cottonlike-con-alas-paquete",
     "name": "Compresa normal Evax Cottonlike con alas",
+    "description": "Paquete",
+    "category": "Cuidado facial y corporal > Higiene íntima"
+  },
+  {
+    "id": "19040",
+    "ean": "8006530676496",
+    "brand": "Evax",
+    "url": "https://tienda.mercadona.es/product/19040/compresa-super-evax-cottonlike-con-alas-paquete",
+    "name": "Compresa super Evax Cottonlike con alas",
     "description": "Paquete",
     "category": "Cuidado facial y corporal > Higiene íntima"
   },
