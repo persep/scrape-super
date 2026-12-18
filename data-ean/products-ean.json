@@ -15210,6 +15210,24 @@
     "category": "Limpieza y hogar > Limpieza baño y WC"
   },
   {
+    "id": "17653",
+    "ean": "8402001056246",
+    "brand": "Delikuit",
+    "url": "https://tienda.mercadona.es/product/17653/trozos-ternera-higado-verduras-salsa-perro-adulto-delikuit-bote",
+    "name": "Trozos de ternera, hígado y verduras en salsa perro adulto Delikuit",
+    "description": "Bote",
+    "category": "Mascotas > Perro"
+  },
+  {
+    "id": "17654",
+    "ean": "8402001056239",
+    "brand": "Delikuit",
+    "url": "https://tienda.mercadona.es/product/17654/trozos-salmon-verduras-salsa-perro-adulto-delikuit-bote",
+    "name": "Trozos de salmón y verduras en salsa perro adulto Delikuit",
+    "description": "Bote",
+    "category": "Mascotas > Perro"
+  },
+  {
     "id": "17657",
     "ean": "8402001057212",
     "brand": "Deliplus",
@@ -21247,6 +21265,15 @@
     "name": "Mascarilla Color Protect Deliplus cabello teñido",
     "description": "Tarro",
     "category": "Cuidado del cabello > Acondicionador y mascarilla"
+  },
+  {
+    "id": "21467",
+    "ean": "8436541401136",
+    "brand": "",
+    "url": "https://tienda.mercadona.es/product/21467/cordero-asar-bandeja",
+    "name": "Cordero para asar",
+    "description": "Bandeja",
+    "category": "Carne > Conejo y cordero"
   },
   {
     "id": "21472",
@@ -65174,6 +65201,15 @@
     "brand": null,
     "url": "https://tienda.mercadona.es/product/69039/berenjena-rayada-pieza",
     "name": "Berenjena rayada",
+    "description": "Pieza",
+    "category": "Fruta y verdura > Verdura"
+  },
+  {
+    "id": "69061",
+    "ean": "2105405690615",
+    "brand": null,
+    "url": "https://tienda.mercadona.es/product/69061/chirivia-pieza",
+    "name": "Chirivía",
     "description": "Pieza",
     "category": "Fruta y verdura > Verdura"
   },
